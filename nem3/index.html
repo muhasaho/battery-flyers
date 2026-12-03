@@ -121,8 +121,8 @@
   .call { position: absolute; left: 1.28in; color: #fff; font-size: 9.5pt; font-weight: 700; line-height: 1.15; white-space: nowrap; }
   .call::before { content: ""; position: absolute; right: 100%; top: .55em; width: .14in; margin-right: 4px; border-top: 1.5px solid var(--gold); }
   .call small { display: block; font-weight: 500; color: #b9cbe0; font-size: 8.5pt; }
-  .parts { display: flex; flex-direction: column; gap: .09in; }
-  .part { border: 1.5px solid var(--line); border-radius: 12px; padding: .08in .12in; align-content: center; display: grid; grid-template-columns: .4in 1fr; gap: 9px; align-items: start; flex: 1; }
+  .parts { display: flex; flex-direction: column; gap: .07in; }
+  .part { border: 1.5px solid var(--line); border-radius: 12px; padding: .06in .12in; align-content: center; display: grid; grid-template-columns: .4in 1fr; gap: 9px; align-items: start; flex: 1; }
   .part svg { width: .38in; height: .38in; display: block; }
   .part h3 { font-size: 12pt; font-weight: 700; color: var(--navy); line-height: 1.15; }
   .part h3 span { font-weight: 600; color: var(--teal); }
@@ -187,6 +187,8 @@
         <ul class="incl">
           <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f4b52a"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#0c2a4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>15 kWh Qcells battery</li>
           <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f4b52a"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#0c2a4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Q.VOLT inverter</li>
+          <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f4b52a"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#0c2a4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free Q.HOME HUB (backup)</li>
+          <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f4b52a"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#0c2a4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Battery management (BMS)</li>
           <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f4b52a"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#0c2a4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Q.HOME monitoring app</li>
           <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f4b52a"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#0c2a4d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>12-year Qcells warranty</li>
         </ul>
@@ -228,7 +230,7 @@
       <div class="btn"><small>Call or text</small>209-739-7065</div>
     </div>
   </div>
-  <div class="fine">*Savings are HTS Technologies' estimate for a typical California solar home on NEM 3 (PG&amp;E's Net Billing Tariff) with a 15 kWh battery: about $2,500 a year, or about $200 a month. This is an estimate, not a guarantee. Your savings depend on how much power you use, the size of your solar system and your rate plan. Payback = $7,000 ÷ $2,500 a year (2.8 years); 12-year savings = 12 × $2,500 − $7,000, at today's rates. Both use the $7,000 equipment price; installation is not included and adds to the total cost and payback time. The 5¢ and 40¢ figures are typical PG&amp;E values and vary by season and plan. The warranty is Qcells' standard product warranty, subject to Qcells terms. Power during outages needs a Q.HOME HUB, and larger batteries cost extra; both are priced separately. <b>Promotional equipment price for a limited time. Installation not included.</b></div>
+  <div class="fine">*Savings are HTS Technologies' estimate for a typical California solar home on NEM 3 (PG&amp;E's Net Billing Tariff) with a 15 kWh battery: about $2,500 a year, or about $200 a month. This is an estimate, not a guarantee. Your savings depend on how much power you use, the size of your solar system and your rate plan. Payback = $7,000 ÷ $2,500 a year (2.8 years); 12-year savings = 12 × $2,500 − $7,000, at today's rates. Both use the $7,000 equipment price; installation is not included and adds to the total cost and payback time. The 5¢ and 40¢ figures are typical PG&amp;E values and vary by season and plan. The warranty is Qcells' standard product warranty, subject to Qcells terms. The Q.HOME HUB is included free; larger batteries cost extra. <b>Promotional equipment price for a limited time. Installation not included.</b></div>
 </div>
 
 <div class="page p2">
@@ -250,15 +252,19 @@
       <div class="parts">
         <div class="part">
           <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#cdeeea"/><rect x="15" y="11" width="14" height="24" rx="3" fill="none" stroke="#1f9a92" stroke-width="2.6"/><rect x="19" y="8" width="6" height="3" rx="1" fill="#1f9a92"/><path d="M23.5 15.5l-4.5 7h4l-1.5 7 5-8h-4z" fill="#1f9a92"/></svg>
-          <div><h3>The battery <span>· Q.SAVE, 15 kWh</span></h3><p>Stores your extra daytime solar for the evening, when power costs the most.</p></div>
+          <div><h3>The battery <span>· Q.SAVE, 15 kWh</span></h3><p>Saves daytime solar for the pricey evening hours.</p></div>
         </div>
         <div class="part">
           <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#e4ecf5"/><rect x="12" y="13" width="20" height="18" rx="3" fill="none" stroke="#0c2a4d" stroke-width="2.4"/><path d="M16 22c1.5-3 3-3 4.5 0s3 3 4.5 0" fill="none" stroke="#0c2a4d" stroke-width="2.2" stroke-linecap="round"/><path d="M18 31v3M26 31v3" stroke="#0c2a4d" stroke-width="2.4" stroke-linecap="round"/></svg>
-          <div><h3>The inverter <span>· Q.VOLT</span></h3><p>Turns battery power into the kind your lights and outlets use.</p></div>
+          <div><h3>The inverter <span>· Q.VOLT</span></h3><p>Turns stored power into power for your home.</p></div>
+        </div>
+        <div class="part">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#dcefff"/><path d="M11 22l11-9 11 9" fill="none" stroke="#1690d6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.5 20v11h15V20" fill="none" stroke="#1690d6" stroke-width="2.6" stroke-linejoin="round"/><path d="M23 21.5l-3.5 5h3l-1 4 3.5-5.2h-3z" fill="#1690d6"/></svg>
+          <div><h3>The backup hub <span>· Q.HOME HUB, free</span></h3><p>Backup in outages: whole home or just essentials.</p></div>
         </div>
         <div class="part">
           <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#fff4d6"/><rect x="15" y="9" width="14" height="26" rx="3" fill="none" stroke="#c98d0e" stroke-width="2.4"/><path d="M19 27v-4M22 27v-8M25 27v-6" stroke="#c98d0e" stroke-width="2.4" stroke-linecap="round"/></svg>
-          <div><h3>The app <span>· included</span></h3><p>See what your solar makes, what your home uses and how full the battery is, live on your phone.</p></div>
+          <div><h3>The app <span>· included</span></h3><p>See solar, usage and battery level on your phone.</p></div>
         </div>
       </div>
       <div class="phone">
@@ -287,7 +293,7 @@
         <ul>
           <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#1f9a92"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Works with most solar systems</b>, including panels from other brands. We check yours during the free bill review.</li>
           <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#1f9a92"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Room to grow:</b> add a module later for 20 kWh (extra cost).</li>
-          <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#1f9a92"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Power during outages?</b> Add the Q.HOME HUB (extra cost).</li>
+          <li><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#1f9a92"/><path d="M4.5 8.3l2.2 2.2 4.8-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Safety built in:</b> a battery management system (BMS) protects it.</li>
         </ul>
       </div>
       <div class="qrcard">
@@ -307,7 +313,7 @@
       <div class="btn"><small>Call or text</small>209-739-7065</div>
     </div>
   </div>
-  <div class="fine">Specifications are from the Qcells Q.HOME CORE datasheet (2024-06 Rev06, North America) for the Q.SAVE D15.0SX battery and Q.VOLT inverter. Usable storage is measured at 90% depth of discharge. Rated life is 6,000 cycles at 90% depth of discharge; "about 16 years" assumes one full charge a day and is not a warranty term. The warranty is Qcells' 12-year standard product warranty, subject to Qcells terms. Compatibility with existing solar is confirmed by a site check. App screen: Qcells Q.HOME app (App Store), example values. Product image: Qcells; the number of battery modules shown may differ from the 15 kWh system. <b>Promotional equipment price for a limited time. Installation not included.</b></div>
+  <div class="fine">Specifications are from the Qcells Q.HOME CORE datasheet (2024-06 Rev06, North America) for the Q.SAVE D15.0SX battery, Q.VOLT inverter and Q.HOME HUB 200SX. Backup power is limited to what the battery and inverter can supply. Usable storage is measured at 90% depth of discharge. Rated life is 6,000 cycles at 90% depth of discharge; "about 16 years" assumes one full charge a day and is not a warranty term. The warranty is Qcells' 12-year standard product warranty, subject to Qcells terms. Compatibility with existing solar is confirmed by a site check. App screen: Qcells Q.HOME app (App Store), example values. Product image: Qcells; the number of battery modules shown may differ from the 15 kWh system. <b>Promotional equipment price for a limited time. Installation not included.</b></div>
 </div>
 </body>
 </html>
