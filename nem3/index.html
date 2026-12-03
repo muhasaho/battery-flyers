@@ -110,18 +110,23 @@
 
   /* ---------- Page 2 ---------- */
   .p2 .sub { max-width: 7.4in; }
-  .gear { display: grid; grid-template-columns: 2.25in 1fr; gap: .2in; margin-top: .17in; }
+  .gear { display: grid; grid-template-columns: 2.02in 1fr 1.28in; gap: .17in; margin-top: .17in; }
+  .phone { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .phone .body { width: 1.28in; background: #101826; border-radius: .2in; padding: .055in; outline: 3px solid #d7e1ea; }
+  .phone .body img { display: block; width: 100%; border-radius: .15in; }
+  .phone span { font-size: 9pt; font-weight: 700; color: var(--navy); margin-top: .07in; text-align: center; line-height: 1.2; }
+  .phone span small { display: block; font-weight: 500; color: var(--muted); font-size: 8.5pt; }
   .tower { position: relative; border-radius: 14px; height: 2.8in; overflow: hidden; background: radial-gradient(120% 80% at 30% 35%, #1d4775, var(--navy) 70%); }
-  .tower img { position: absolute; left: .32in; top: .14in; height: 2.52in; display: block; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
-  .call { position: absolute; left: 1.4in; color: #fff; font-size: 9.5pt; font-weight: 700; line-height: 1.15; white-space: nowrap; }
-  .call::before { content: ""; position: absolute; right: 100%; top: .55em; width: .17in; margin-right: 5px; border-top: 1.5px solid var(--gold); }
+  .tower img { position: absolute; left: .24in; top: .14in; height: 2.52in; display: block; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
+  .call { position: absolute; left: 1.28in; color: #fff; font-size: 9.5pt; font-weight: 700; line-height: 1.15; white-space: nowrap; }
+  .call::before { content: ""; position: absolute; right: 100%; top: .55em; width: .14in; margin-right: 4px; border-top: 1.5px solid var(--gold); }
   .call small { display: block; font-weight: 500; color: #b9cbe0; font-size: 8.5pt; }
   .parts { display: flex; flex-direction: column; gap: .09in; }
-  .part { border: 1.5px solid var(--line); border-radius: 12px; padding: .09in .14in; align-content: center; display: grid; grid-template-columns: .44in 1fr; gap: 11px; align-items: start; flex: 1; }
-  .part svg { width: .42in; height: .42in; display: block; }
-  .part h3 { font-size: 12.5pt; font-weight: 700; color: var(--navy); line-height: 1.15; }
+  .part { border: 1.5px solid var(--line); border-radius: 12px; padding: .08in .12in; align-content: center; display: grid; grid-template-columns: .4in 1fr; gap: 9px; align-items: start; flex: 1; }
+  .part svg { width: .38in; height: .38in; display: block; }
+  .part h3 { font-size: 12pt; font-weight: 700; color: var(--navy); line-height: 1.15; }
   .part h3 span { font-weight: 600; color: var(--teal); }
-  .part p { font-size: 10pt; line-height: 1.3; color: var(--muted); margin-top: 3px; }
+  .part p { font-size: 9.7pt; line-height: 1.3; color: var(--muted); margin-top: 3px; }
 
   .glance { margin-top: .17in; }
   .glance h2, .know h2 { font-size: 15pt; font-weight: 700; color: var(--navy); }
@@ -245,16 +250,20 @@
       <div class="parts">
         <div class="part">
           <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#cdeeea"/><rect x="15" y="11" width="14" height="24" rx="3" fill="none" stroke="#1f9a92" stroke-width="2.6"/><rect x="19" y="8" width="6" height="3" rx="1" fill="#1f9a92"/><path d="M23.5 15.5l-4.5 7h4l-1.5 7 5-8h-4z" fill="#1f9a92"/></svg>
-          <div><h3>The battery <span>· Q.SAVE, 15 kWh</span></h3><p>Stores your extra daytime solar so you can use it in the evening, when power costs the most.</p></div>
+          <div><h3>The battery <span>· Q.SAVE, 15 kWh</span></h3><p>Stores your extra daytime solar for the evening, when power costs the most.</p></div>
         </div>
         <div class="part">
           <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#e4ecf5"/><rect x="12" y="13" width="20" height="18" rx="3" fill="none" stroke="#0c2a4d" stroke-width="2.4"/><path d="M16 22c1.5-3 3-3 4.5 0s3 3 4.5 0" fill="none" stroke="#0c2a4d" stroke-width="2.2" stroke-linecap="round"/><path d="M18 31v3M26 31v3" stroke="#0c2a4d" stroke-width="2.4" stroke-linecap="round"/></svg>
-          <div><h3>The inverter <span>· Q.VOLT</span></h3><p>Turns stored battery power into the kind your lights and outlets use. It sits on top of the battery.</p></div>
+          <div><h3>The inverter <span>· Q.VOLT</span></h3><p>Turns battery power into the kind your lights and outlets use.</p></div>
         </div>
         <div class="part">
           <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#fff4d6"/><rect x="15" y="9" width="14" height="26" rx="3" fill="none" stroke="#c98d0e" stroke-width="2.4"/><path d="M19 27v-4M22 27v-8M25 27v-6" stroke="#c98d0e" stroke-width="2.4" stroke-linecap="round"/></svg>
-          <div><h3>The app <span>· included</span></h3><p>See on your phone how much power your solar makes, what your home uses and how full the battery is.</p></div>
+          <div><h3>The app <span>· included</span></h3><p>See what your solar makes, what your home uses and how full the battery is, live on your phone.</p></div>
         </div>
+      </div>
+      <div class="phone">
+        <div class="body"><img src="assets/qhome-app.jpg" alt="Q.HOME app home screen showing solar, battery, grid and home power"></div>
+        <span>Q.HOME app<small>home screen</small></span>
       </div>
     </div>
 
@@ -298,7 +307,7 @@
       <div class="btn"><small>Call or text</small>209-739-7065</div>
     </div>
   </div>
-  <div class="fine">Specifications are from the Qcells Q.HOME CORE datasheet (2024-06 Rev06, North America) for the Q.SAVE D15.0SX battery and Q.VOLT inverter. Usable storage is measured at 90% depth of discharge. Rated life is 6,000 cycles at 90% depth of discharge; "about 16 years" assumes one full charge a day and is not a warranty term. The warranty is Qcells' 12-year standard product warranty, subject to Qcells terms. Compatibility with existing solar is confirmed by a site check. Product image: Qcells; the number of battery modules shown may differ from the 15 kWh system. <b>Promotional price for a limited time, subject to a site check.</b></div>
+  <div class="fine">Specifications are from the Qcells Q.HOME CORE datasheet (2024-06 Rev06, North America) for the Q.SAVE D15.0SX battery and Q.VOLT inverter. Usable storage is measured at 90% depth of discharge. Rated life is 6,000 cycles at 90% depth of discharge; "about 16 years" assumes one full charge a day and is not a warranty term. The warranty is Qcells' 12-year standard product warranty, subject to Qcells terms. Compatibility with existing solar is confirmed by a site check. App screen: Qcells Q.HOME app (App Store), example values. Product image: Qcells; the number of battery modules shown may differ from the 15 kWh system. <b>Promotional price for a limited time, subject to a site check.</b></div>
 </div>
 </body>
 </html>
